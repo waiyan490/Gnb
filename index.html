@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🌙 ခလေးလေးအတွက် Good Night 🤍</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+html,
+body{
+    margin:0;
+    width:100%;
+    min-height:100%;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    font-family:
+    "Myanmar Text",
+    "Noto Sans Myanmar",
+    Arial,
+    sans-serif;
+
+    color:white;
+
+    background:
+    radial-gradient(
+        circle at 50% 0%,
+        #7771b7 0%,
+        #474276 32%,
+        #252146 68%,
+        #090914 100%
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+
+/* ================= MOON ================= */
+
+.moon{
+    position:fixed;
+
+    top:55px;
+    right:9%;
+
+    width:75px;
+    height:75px;
+
+    background:#fff8dc;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 0 20px #fff8dc,
+    0 0 50px rgba(255,240,190,.6),
+    0 0 90px rgba(220,210,255,.3);
+
+    z-index:1;
+}
+
+
+/* ================= STARS ================= */
+
+.star{
+    position:fixed;
+    color:white;
+    z-index:1;
+
+    animation:
+    twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+
+    from{
+        opacity:.2;
+        transform:scale(.6);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.25);
+    }
+}
+
+
+/* ================= CONTAINER ================= */
+
+.container{
+
+    width:94%;
+    max-width:540px;
+
+    padding:
+    95px
+    8px
+    55px;
+
+    text-align:center;
+
+    position:relative;
+    z-index:5;
+}
+
+
+/* ================= PAGE ================= */
+
+.page{
+    width:100%;
+
+    animation:
+    pageIn .65s ease;
+}
+
+.hidden{
+    display:none !important;
+}
+
+@keyframes pageIn{
+
+    from{
+        opacity:0;
+
+        transform:
+        translateY(20px)
+        scale(.97);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+        translateY(0)
+        scale(1);
+    }
+}
+
+
+/* ================= ICON ================= */
+
+.icon{
+
+    font-size:50px;
+
+    margin-bottom:8px;
+
+    animation:
+    iconFloat 2.5s infinite;
+
+    filter:
+    drop-shadow(
+        0 0 12px
+        rgba(255,220,245,.8)
+    );
+}
+
+@keyframes iconFloat{
+
+    0%,100%{
+        transform:
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateY(-8px)
+        scale(1.06);
+    }
+}
+
+
+/* ================= TITLE ================= */
+
+h1{
+
+    font-size:
+    clamp(28px,8vw,40px);
+
+    line-height:1.4;
+
+    margin:
+    8px 0 22px;
+
+    color:#fffaff;
+
+    text-shadow:
+
+    0 0 10px #ffdff0,
+
+    0 0 25px #c9b7ff,
+
+    0 0 45px #7772d8;
+}
+
+
+h2{
+
+    font-size:
+    clamp(23px,7vw,31px);
+
+    line-height:1.5;
+
+    margin:
+    8px 0 22px;
+
+    color:#fffaff;
+
+    text-shadow:
+
+    0 0 10px #ffe0ef,
+
+    0 0 25px #bcaeff;
+}
+
+
+/* ================= MESSAGE / POEM ================= */
+
+.message,
+.poem{
+
+    font-family:
+    "Myanmar Text",
+    "Noto Sans Myanmar",
+    Arial,
+    sans-serif;
+
+    font-size:20px;
+
+    line-height:2.15;
+
+    color:#fffaff;
+
+    text-shadow:
+
+    0 0 5px
+    rgba(220,210,255,.9),
+
+    0 0 10px
+    rgba(190,180,255,.35);
+
+    background:
+    rgba(20,17,55,.48);
+
+    border-radius:22px;
+
+    padding:
+    23px
+    17px;
+
+    backdrop-filter:
+    blur(6px);
+
+    white-space:normal;
+
+    overflow-wrap:break-word;
+
+    width:100%;
+}
+
+
+/* ================= POEM ================= */
+
+.poem span{
+
+    display:block;
+
+    margin:
+    9px 0;
+}
+
+
+/* ================= HIGHLIGHT ================= */
+
+.highlight{
+
+    color:#ffe3f1;
+
+    font-weight:bold;
+
+    text-shadow:
+
+    0 0 6px
+    rgba(255,220,240,.9),
+
+    0 0 12px
+    rgba(220,190,255,.5);
+}
+
+
+/* ================= BUTTON ================= */
+
+button{
+
+    margin-top:22px;
+
+    padding:
+    13px
+    28px;
+
+    border:0;
+
+    border-radius:30px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #8177dc,
+        #c184c9,
+        #927de0
+    );
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    box-shadow:
+
+    0 0 18px
+    rgba(160,140,240,.7),
+
+    0 0 35px
+    rgba(220,150,220,.3);
+
+    cursor:pointer;
+}
+
+button:active{
+
+    transform:
+    scale(.94);
+}
+
+
+/* ================= FLOATING ================= */
+
+.floating{
+
+    position:fixed;
+
+    bottom:-30px;
+
+    pointer-events:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    z-index:2;
+
+    animation:
+    rise linear forwards;
+
+    text-shadow:
+
+    0 0 6px white,
+
+    0 0 15px
+    rgba(190,190,255,.9),
+
+    0 0 25px
+    rgba(220,190,255,.6);
+}
+
+
+@keyframes rise{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        translateX(0)
+
+        scale(.3)
+
+        rotate(0deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:1;
+    }
+
+    50%{
+
+        transform:
+
+        translateY(-50vh)
+
+        translateX(25px)
+
+        scale(1)
+
+        rotate(160deg);
+    }
+
+    100%{
+
+        transform:
+
+        translateY(-110vh)
+
+        translateX(-25px)
+
+        scale(.2)
+
+        rotate(360deg);
+
+        opacity:0;
+    }
+}
+
+
+/* ================= PHONE ================= */
+
+@media(max-width:600px){
+
+    .container{
+
+        width:95%;
+
+        padding:
+        90px
+        5px
+        50px;
+    }
+
+    .message,
+    .poem{
+
+        font-size:19px;
+
+        line-height:2.05;
+
+        padding:
+        21px
+        14px;
+    }
+
+    .poem span{
+
+        margin:
+        8px 0;
+    }
+}
+
+
+/* ================= SMALL PHONE ================= */
+
+@media(max-width:380px){
+
+    .container{
+
+        width:96%;
+
+        padding:
+        80px
+        4px
+        45px;
+    }
+
+    .moon{
+
+        width:60px;
+        height:60px;
+
+        top:45px;
+    }
+
+    .icon{
+
+        font-size:42px;
+    }
+
+    h1{
+
+        font-size:28px;
+
+        line-height:1.4;
+    }
+
+    h2{
+
+        font-size:23px;
+
+        line-height:1.5;
+    }
+
+    .message,
+    .poem{
+
+        font-size:18px;
+
+        line-height:1.95;
+
+        padding:
+        19px
+        12px;
+    }
+
+    .poem span{
+
+        margin:
+        7px 0;
+    }
+
+    button{
+
+        font-size:15px;
+
+        padding:
+        11px
+        23px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ================= MOON ================= -->
+
+<div class="moon"></div>
+
+
+<!-- ================= STARS ================= -->
+
+<div class="star" style="top:12%;left:12%;">✦</div>
+<div class="star" style="top:22%;left:28%;">✧</div>
+<div class="star" style="top:17%;left:68%;">⋆</div>
+<div class="star" style="top:35%;left:88%;">✦</div>
+<div class="star" style="top:60%;left:8%;">✧</div>
+<div class="star" style="top:72%;left:91%;">⋆</div>
+<div class="star" style="top:44%;left:78%;">✦</div>
+
+
+<div class="container">
+
+
+<!-- ================================================= -->
+<!-- PAGE 1 -->
+<!-- ================================================= -->
+
+<div id="page1" class="page">
+
+<div class="icon">
+🌙🧸🤍
+</div>
+
+<h1>
+Good Night ခလေးလေး 🌙
+</h1>
+
+<div class="message">
+
+ခလေးလေးရေ… 🤍<br><br>
+
+ညလေးလည်း တဖြည်းဖြည်းနက်လာပြီနော်။ 🌙<br>
+
+ဒီနေ့တစ်နေ့လုံး
+ပင်ပန်းခဲ့တာတွေရှိရင်
+အခုညလေးနဲ့အတူ ခဏထားခဲ့လိုက်တော့။ 🫧<br><br>
+
+ဒီနေ့တော့
+ခလေးလေးကို တစ်ခုပဲပြောချင်တယ်…<br>
+
+<span class="highlight">
+ကိုယ့်ကိုယ်ကို ဂရုစိုက်ပေးနော်။ 🤍
+</span><br><br>
+
+အထူးသဖြင့်
+သွားလေးနာနေတယ်ဆိုတော့
+နာနေတဲ့အချိန်မှာ အရမ်းမပင်ပန်းအောင်
+နားနားနေနေပါနော်။ 🥺🌷<br><br>
+
+အိပ်ရေးလည်း မပျက်စေနဲ့နော်။<br>
+ညနက်အထိ မနေနဲ့တော့… 🧸<br><br>
+
+ဒီညတော့
+ဖုန်းလေးချထားပြီး
+စောစောအိပ်လိုက်ပါနော်။ 🌙💤
+
+</div>
+
+
+<button onclick="nextPage(2)">
+🫧 ချော့သိပ်စကားလေး
+</button>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- PAGE 2 -->
+<!-- ================================================= -->
+
+<div id="page2" class="page hidden">
+
+<div class="icon">
+🧸🌙🫂
+</div>
+
+<h2>
+🤍 ခလေးလေး ကျန်းမာရေးဂရုစိုက်နော်
+</h2>
+
+<div class="message">
+
+ခလေးလေးရေ… 🌷<br><br>
+
+သွားနာနေတာကို
+ပေါ့ပေါ့လေး မထားနဲ့နော်။ 🥺<br><br>
+
+နာနေတဲ့အချိန်မှာ
+အရမ်းမာတဲ့အစားအစာတွေ
+မစားဘဲ နားနားနေနေပါ။ 🤍<br><br>
+
+ရေကိုလည်း
+လုံလောက်အောင် သောက်ပေးနော်။ 💧<br><br>
+
+သွားနာတာ မသက်သာဘူး၊
+ပိုနာလာတယ်ဆိုရင်
+အိမ်ကလူကြီးတစ်ယောက်ကို ပြောပြီး
+သွားဆရာဝန်နဲ့လည်း
+စစ်ဆေးပေးစေချင်တယ်။ 🌷<br><br>
+
+<span class="highlight">
+ခလေးလေးကျန်းမာနေရင်
+အဲ့ဒါလေးတစ်ခုတင်
+စိတ်ချမ်းသာရပြီ။ 🤍
+</span><br><br>
+
+ကိုယ့်ကျန်းမာရေးကို
+တန်ဖိုးထားပြီး ဂရုစိုက်ပေးနော်။ 🧸
+
+</div>
+
+
+<button onclick="nextPage(3)">
+🌸 ဆုတောင်းစကားလေး
+</button>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- PAGE 3 -->
+<!-- ================================================= -->
+
+<div id="page3" class="page hidden">
+
+<div class="icon">
+🌷✨🤍
+</div>
+
+<h2>
+🌙 ခလေးလေးအတွက် ဆုတောင်း
+</h2>
+
+<div class="poem">
+
+<span>
+ဒီညမှာ ခလေးလေးရဲ့
+စိတ်လေး အေးချမ်းပါစေ။ 🌙
+</span>
+
+<span>
+ပင်ပန်းခဲ့သမျှတွေ
+အိပ်ရာဝင်တဲ့အချိန်မှာ
+တဖြည်းဖြည်း ပျောက်ကွယ်ပါစေ။ 🤍
+</span>
+
+<span>
+နာနေတဲ့ သွားလေးလည်း
+အမြန်ဆုံး သက်သာပါစေ။ 🥺🌷
+</span>
+
+<span>
+ခလေးလေးရဲ့ ခန္ဓာကိုယ်လေး
+ကျန်းမာပြီး
+အားအင်ပြည့်ပါစေ။ 🫧
+</span>
+
+<span>
+နေ့ရက်တိုင်းမှာ
+စိတ်ညစ်စရာထက်
+ပြုံးစရာလေးတွေ ပိုများပါစေ။ ✨
+</span>
+
+<span>
+အိပ်မက်တိုင်းကလည်း
+နူးညံ့ပြီး လှပပါစေ။ 🌙
+</span>
+
+<span>
+မနက်နိုးလာတဲ့အခါ
+စိတ်လေးကြည်လင်ပြီး
+အပြုံးလေးနဲ့ နိုးလာနိုင်ပါစေ။ ☀️🤍
+</span>
+
+<span class="highlight">
+
+ခလေးလေးရဲ့
+နေ့တိုင်းနေ့တိုင်းမှာ
+ကျန်းမာခြင်း၊
+ပျော်ရွှင်ခြင်းနဲ့
+အေးချမ်းခြင်းတွေ
+အမြဲရှိပါစေ။ 🤍✨
+
+</span>
+
+</div>
+
+
+<button onclick="nextPage(4)">
+💗 အိပ်ချိန်ကဗျာ
+</button>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- PAGE 4 -->
+<!-- ================================================= -->
+
+<div id="page4" class="page hidden">
+
+<div class="icon">
+🌙🪻✨
+</div>
+
+<h2>
+💗 ခလေးလေးအတွက် ညကဗျာ
+</h2>
+
+<div class="poem">
+
+<span>
+ညလေးတိတ်ဆိတ်လာပြီ၊
+လမင်းလေးလည်း လင်းလာပြီ… 🌙
+</span>
+
+<span>
+နေ့တစ်နေ့လုံး
+ပင်ပန်းခဲ့တဲ့ ခလေးလေးရေ၊
+အခုတော့ နားလိုက်တော့နော်။ 🤍
+</span>
+
+<span>
+သွားလေးနာနေလို့
+စိတ်ညစ်နေမယ်ဆိုရင်တောင်
+ဒီညမှာ ခဏမေ့ထားလိုက်ပါ။ 🫧
+</span>
+
+<span>
+အိပ်ရေးပျက်ပြီး
+ပင်ပန်းမနေစေချင်လို့
+စောစောအိပ်စေချင်တယ်။ 🧸
+</span>
+
+<span>
+လမင်းလေးက
+ကောင်းကင်ပေါ်ကနေ
+အေးအေးလေး လင်းပေးသလို… 🌙
+</span>
+
+<span>
+ဒီညမှာလည်း
+ခလေးလေးရဲ့အိပ်မက်တွေ
+လှပနေပါစေ။ 🤍
+</span>
+
+<span>
+နာကျင်မှုတွေ လျော့ပါစေ၊
+ပင်ပန်းမှုတွေ ပျောက်ပါစေ၊
+အေးချမ်းမှုတွေပဲ ကျန်ပါစေ။ 🌷
+</span>
+
+<span class="highlight">
+
+မျက်လုံးလေးမှိတ်၊
+အသက်ရှူလေး ဖြည်းဖြည်းထား၊
+အတွေးတွေ ခဏချပြီး
+အိပ်လိုက်တော့နော်… 🧸💤
+
+</span>
+
+<span>
+မနက်ဖြန်နိုးလာတဲ့အခါ
+ပိုကျန်းမာပြီး
+ပိုပျော်ရွှင်တဲ့ ခလေးလေးဖြစ်ပါစေ။ ☀️🤍
+</span>
+
+</div>
+
+
+<button onclick="nextPage(5)">
+🧸 နောက်ဆုံး Good Night
+</button>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- PAGE 5 -->
+<!-- ================================================= -->
+
+<div id="page5" class="page hidden">
+
+<div class="icon">
+🌙🧸💤🤍
+</div>
+
+<h1>
+Good Night ပါ ခလေးလေးရေ… 🌙
+</h1>
+
+<div class="message">
+
+ခလေးလေးရေ… 🤍<br><br>
+
+ဒီနေ့တော့
+တစ်နေ့လုံး ပင်ပန်းခဲ့ပြီဆိုတော့
+အခုညမှာ အေးအေးချမ်းချမ်း
+နားလိုက်တော့နော်။ 🫧<br><br>
+
+သွားလေးနာနေတာလည်း
+အမြန်ဆုံး သက်သာပါစေ။ 🥺<br><br>
+
+နာနေတဲ့အချိန်မှာ
+ကိုယ့်ကိုယ်ကို ပိုဂရုစိုက်ပြီး
+အရမ်းမပင်ပန်းအောင်
+နားနားနေနေပါနော်။ 🌷<br><br>
+
+<span class="highlight">
+အိပ်ရေးမပျက်ဖို့လည်း
+အရေးကြီးတယ်နော်။ 🤍
+</span><br><br>
+
+ညနက်အထိ ဖုန်းကြည့်မနေဘဲ
+ဖုန်းလေးချ၊ 📱<br>
+ခေါင်းအုံးလေးပေါ် ခေါင်းချ၊ 🛏️<br>
+မျက်လုံးလေးမှိတ်ပြီး
+စိတ်လေးအေးအေးထားကာ
+အိပ်လိုက်ပါ။ 🌙💤<br><br>
+
+မနက်ဖြန်နိုးလာတဲ့အခါ
+ဒီနေ့ထက် ပိုသက်သာပြီး
+ပိုအားရှိပါစေ။ ☀️🤍<br><br>
+
+ကျန်းမာရေးကို ဂရုစိုက်၊
+အစားအသောက်မှန်မှန်စား၊
+ရေလည်း သောက်ပေးနော်။ 💧🌷<br><br>
+
+<span class="highlight">
+ခလေးလေး ကျန်းမာနေတာက
+အရေးကြီးဆုံးပါပဲ။ 🤍
+</span><br><br>
+
+ဒီညမှာ
+အိပ်မက်ကောင်းလေးတွေပဲ
+မက်ပါစေ။ ✨<br><br>
+
+မနက်နိုးလာရင်
+အပြုံးလေးနဲ့ နိုးလာပါစေ။ ☀️🧸<br><br>
+
+<span class="highlight">
+
+အခုတော့ ဘာမှမတွေးတော့နဲ့နော်…<br>
+ညနက်နေပြီဆိုတော့
+စောစောအိပ်တော့။ 🌙💤<br><br>
+
+နာနေတဲ့သွားလေးလည်း
+ညအိပ်ပြီး မနက်နိုးလာရင်
+သက်သာလာပါစေ။ 🤍🌷
+
+</span><br><br>
+
+<b>
+Good Night ပါ
+ခလေးလေးရေ… 🌙🤍🧸
+</b>
+
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+
+/* ================= FLOATING PARTICLES ================= */
+
+function createFloating(){
+
+    const item =
+        document.createElement("div");
+
+    item.className =
+        "floating";
+
+
+    const symbols = [
+
+        "✦",
+        "✧",
+        "⋆",
+        "˚",
+        "⊹",
+        "₊˚",
+        "❋",
+        "✿",
+        "𖤓",
+        "☾",
+        "♡",
+        "🤍"
+
+    ];
+
+
+    item.innerHTML =
+        symbols[
+            Math.floor(
+                Math.random() *
+                symbols.length
+            )
+        ];
+
+
+    item.style.left =
+        Math.random() *
+        100 +
+        "vw";
+
+
+    item.style.fontSize =
+        (
+            10 +
+            Math.random() *
+            20
+        ) +
+        "px";
+
+
+    item.style.animationDuration =
+        (
+            7 +
+            Math.random() *
+            8
+        ) +
+        "s";
+
+
+    item.style.opacity =
+        .35 +
+        Math.random() *
+        .6;
+
+
+    document.body.appendChild(item);
+
+
+    setTimeout(
+        ()=>{
+            item.remove();
+        },
+        15000
+    );
+
+}
+
+
+setInterval(
+    createFloating,
+    650
+);
+
+
+/* ================= PAGE NAVIGATION ================= */
+
+function nextPage(pageNumber){
+
+    document
+    .querySelectorAll(".page")
+    .forEach(
+        page=>{
+            page.classList.add(
+                "hidden"
+            );
+        }
+    );
+
+
+    const next =
+        document.getElementById(
+            "page" +
+            pageNumber
+        );
+
+
+    if(next){
+
+        next.classList.remove(
+            "hidden"
+        );
+
+        window.scrollTo({
+            top:0,
+            behavior:"smooth"
+        });
+
+    }
+
+}
+
+</script>
+
+</body>
+  </html>
